@@ -1,0 +1,3 @@
+Rencana Pengembangan
+1. Fokus ke keamanan jaringan, web programming, dan AI
+2. Fokus ke implementasi pengetahuan
